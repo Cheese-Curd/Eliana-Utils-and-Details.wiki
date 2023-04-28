@@ -1,1 +1,1 @@
-Welcome to the wiki, I will add a wiki for each item on how to use them and ways to use them etc.
+Welcome to the wiki, I will add a wiki page for each item on how to use them and ways to use them etc.
