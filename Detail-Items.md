@@ -1,3 +1,2 @@
 # List of detail items.
-
-`[More to be added]`
+* [Broken Light](https://github.com/Cheese-Curd/Eliana-Utils-and-Details/wiki/Broken-Light)
